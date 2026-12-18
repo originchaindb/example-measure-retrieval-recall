@@ -1,6 +1,6 @@
 # Measure retrieval recall
 
-**Historical archives** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4001) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#measure-retrieval-recall)
+**Historical archives** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4001)
 
 **Did the search recover all the useful records?** A historian needs every relevant note about a journey. Even a lovely answer can miss an important part of the story if a source never reaches the model.
 
